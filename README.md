@@ -7,6 +7,8 @@
 
 <p align="center">
   <a href="https://github.com/faboweb/beatgrid/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/faboweb/beatgrid/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://crates.io/crates/beatgrid"><img alt="crates.io" src="https://img.shields.io/crates/v/beatgrid.svg"></a>
+  <a href="https://docs.rs/beatgrid"><img alt="docs.rs" src="https://img.shields.io/docsrs/beatgrid"></a>
   <a href="LICENSE"><img alt="MIT" src="https://img.shields.io/badge/license-MIT-blue.svg"></a>
   <img alt="pure Rust" src="https://img.shields.io/badge/pure-Rust-orange.svg">
   <img alt="tempo agrees with Traktor 94%" src="https://img.shields.io/badge/tempo%20%3D%20Traktor-94%25-ff4d6d.svg">
