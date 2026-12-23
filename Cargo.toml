@@ -1,0 +1,28 @@
+[package]
+name = "beatgrid"
+version = "0.1.0"
+edition = "2021"
+description = "Tempo, beatgrid (BPM + first downbeat), key and loudness analysis for DJ music, in pure Rust"
+license = "MIT"
+repository = "https://github.com/faboweb/beatgrid"
+readme = "README.md"
+keywords = ["bpm", "beatgrid", "key-detection", "dj", "audio-analysis"]
+categories = ["multimedia::audio"]
+
+[dependencies]
+rustfft = "6.4"
+symphonia = { version = "0.6", features = ["all"], optional = true }
+rten = { version = "0.24", optional = true }
+rten-tensor = { version = "0.24", optional = true }
+beat-this = { version = "1.1", default-features = false, optional = true }
+
+[features]
+default = ["decode"]
+# Decode MP3, AAC/M4A, FLAC, WAV, AIFF, Ogg with symphonia.
+decode = ["dep:symphonia"]
+# Check the beat phase and bar 1 with the beat_this model (ONNX files supplied by the caller).
+beat-this = ["dep:rten", "dep:rten-tensor", "dep:beat-this"]
+
+[[example]]
+name = "analyze"
+required-features = ["decode"]
