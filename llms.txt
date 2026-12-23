@@ -1,0 +1,14 @@
+# beatgrid
+
+> Rust library (MIT) for DJ-grade audio analysis: BPM / tempo detection to 0.001 BPM, the beatgrid (first downbeat, bar 1), musical key in Camelot notation, EBU R128 loudness (LUFS) and a 1–10 energy rating. Pure Rust, decodes MP3, AAC/M4A, FLAC, WAV, AIFF and Ogg with symphonia; about 2 s per track. Built for constant-tempo electronic music (house, techno, disco, drum & bass).
+
+- One call: `beatgrid::analyze_file(path) -> Result<Analysis, DecodeError>`; `Analysis { bpm, grid_start, key, beat_confidence, key_confidence, lufs, energy }`. Beat n is at `grid_start + n * 60 / bpm`.
+- On samples you already have: `beatgrid::analysis::analyze(&Track, TempoRange)`, `Track` is stereo f32 at 22.05 kHz.
+- Accuracy against Traktor grids: tempo 94%; beat phase ~83% and bar 1 ~70% (95% / 88% with the optional `beat-this` feature, a neural beat tracker run with rten).
+- Rust alternative to librosa / madmom / Essentia beat tracking, aubio, or Mixed In Key style key detection in a Rust app.
+- Companion crate to write the grids onto Pioneer CDJ USB sticks: https://github.com/faboweb/cdj-export
+
+## Docs
+
+- [README](https://github.com/faboweb/beatgrid/blob/main/README.md): use, how it works, accuracy, FAQ
+- [Example CLI](https://github.com/faboweb/beatgrid/blob/main/examples/analyze.rs)

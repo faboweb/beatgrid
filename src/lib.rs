@@ -1,4 +1,7 @@
-//! Tempo, beatgrid, key and loudness analysis for DJ music (constant-tempo electronic, house, techno, …).
+//! BPM detection, beatgrid (first downbeat), musical key (Camelot) and
+//! loudness (LUFS) analysis for DJ music: constant-tempo house, techno,
+//! electro, disco, drum & bass. Pure Rust; decodes MP3, AAC, FLAC, WAV, AIFF
+//! and Ogg itself.
 //!
 //! ```no_run
 //! let a = beatgrid::analyze_file(std::path::Path::new("track.mp3")).unwrap();

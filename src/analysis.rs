@@ -687,7 +687,7 @@ pub fn grid_diagnostics(track: &Track, bpm: f64, first_beat_s: f64) -> (f64, f64
         t += beat;
     }
     let med = |v: &mut Vec<f64>| { v.sort_by(|a, b| a.partial_cmp(b).unwrap()); v.get(v.len() / 2).copied().unwrap_or(f64::NAN) };
-    let drift: Vec<f64> = per_min.iter_mut().filter(|v| v.len() >= 20).map(|v| med(v)).collect();
+    let drift: Vec<f64> = per_min.iter_mut().filter(|v| v.len() >= 20).map(med).collect();
     (med(&mut valleys) * 1000.0, med(&mut peaks) * 1000.0, drift)
 }
 

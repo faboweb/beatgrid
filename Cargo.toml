@@ -2,11 +2,11 @@
 name = "beatgrid"
 version = "0.1.0"
 edition = "2021"
-description = "Tempo, beatgrid (BPM + first downbeat), key and loudness analysis for DJ music, in pure Rust"
+description = "BPM, beatgrid (first downbeat), key (Camelot) and loudness (LUFS) detection for DJ music, in pure Rust"
 license = "MIT"
 repository = "https://github.com/faboweb/beatgrid"
 readme = "README.md"
-keywords = ["bpm", "beatgrid", "key-detection", "dj", "audio-analysis"]
+keywords = ["bpm", "beat-detection", "key-detection", "dj", "tempo"]
 categories = ["multimedia::audio"]
 
 [dependencies]
