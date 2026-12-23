@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/grid.svg" alt="beatgrid's grid over bars 17 to 20 of a 123 BPM track: every line lands on a kick, bar lines in red" width="100%">
+  <img src="https://raw.githubusercontent.com/faboweb/beatgrid/main/docs/grid.svg" alt="beatgrid's grid over bars 17 to 20 of a 123 BPM track: every line lands on a kick, bar lines in red" width="100%">
 </p>
 
 ```text

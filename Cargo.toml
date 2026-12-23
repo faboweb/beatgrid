@@ -6,6 +6,7 @@ description = "BPM, beatgrid (first downbeat), key (Camelot) and loudness (LUFS)
 license = "MIT"
 repository = "https://github.com/faboweb/beatgrid"
 readme = "README.md"
+exclude = [".github/"]
 keywords = ["bpm", "beat-detection", "key-detection", "dj", "tempo"]
 categories = ["multimedia::audio"]
 
